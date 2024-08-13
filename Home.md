@@ -1,0 +1,1 @@
+To share my life, my learning processes and learning paths, and my progresses.
